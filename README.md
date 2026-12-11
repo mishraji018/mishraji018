@@ -1,26 +1,28 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=header" width="100%" alt="" />
 
-<img align="right" width="190" src="https://images.weserv.nl/?url=github.com/mishraji018.png&w=400&h=400&fit=cover&mask=circle" alt="Pawan Kumar Mishra" />
+<div align="center">
 
-<a href="https://github.com/mishraji018"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=36&duration=3500&pause=1500&color=58A6FF&vCenter=true&width=560&height=60&lines=Pawan+Kumar+Mishra" alt="Pawan Kumar Mishra" /></a>
+<img width="170" src="https://images.weserv.nl/?url=github.com/mishraji018.png&w=400&h=400&fit=cover&mask=circle" alt="Pawan Kumar Mishra" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8B949E&vCenter=true&width=560&height=36&lines=Software+Developer;Building+AI-powered+desktop+tools;Full-stack+web+apps+%26+automation;Turning+ideas+into+working+products" alt="Software Developer" />
+<br />
+
+<a href="https://mishraji018.github.io/resume_mine/"><img src="https://img.shields.io/badge/%F0%9F%93%84%20VIEW%20MY%20RESUME-E11D48?style=for-the-badge" alt="View my resume" /></a>
+
+<a href="https://github.com/mishraji018"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=36&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Pawan+Kumar+Mishra" alt="Pawan Kumar Mishra" /></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8B949E&center=true&vCenter=true&width=700&height=36&lines=Software+Developer;Building+AI-powered+desktop+tools;Full-stack+web+apps+%26+automation;Turning+ideas+into+working+products" alt="Software Developer" />
 
 I turn ideas into working products: voice assistants, business intelligence dashboards, and real-time apps.
 
-<img src="https://img.shields.io/badge/%F0%9F%93%8D%20Location-Ghaziabad%2C%20India-1F2937?style=flat-square" alt="Location: Ghaziabad, India" />
-<img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Status-Open%20to%20work-2ea043?style=flat-square" alt="Status: Open to work" />
-<img src="https://img.shields.io/badge/%F0%9F%8E%AF%20Focus-AI%20%26%20Automation-8B5CF6?style=flat-square" alt="Focus: AI and Automation" />
+<kbd>&nbsp;📍 Ghaziabad, India&nbsp;</kbd>&nbsp;
+<kbd>&nbsp;🟢 Open to work&nbsp;</kbd>&nbsp;
+<kbd>&nbsp;🎯 AI &amp; Automation&nbsp;</kbd>
 
-<img src="https://img.shields.io/badge/Internships%20%26%20Collabs-2ea043?style=for-the-badge&logo=handshake&logoColor=white&label=OPEN%20TO&labelColor=374151" alt="Open to internships and collabs" />
-<img src="https://img.shields.io/badge/AI%20%2F%20ML-8B5CF6?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI / ML" />
-<img src="https://img.shields.io/badge/Full%20Stack-0A66C2?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack" />
+<kbd>&nbsp;🤝 Internships &amp; Collabs&nbsp;</kbd>&nbsp;
+<kbd>&nbsp;🧠 AI / ML&nbsp;</kbd>&nbsp;
+<kbd>&nbsp;🌐 Full Stack&nbsp;</kbd>
 
-<a href="https://mishraji018.github.io/resume_mine/"><img src="https://img.shields.io/badge/View%20Resume-E11D48?style=for-the-badge&logo=readme&logoColor=white" alt="View Resume" /></a>
-<a href="#lets-connect"><img src="https://img.shields.io/badge/Contact%20Me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me" /></a>
-<a href="https://leetcode.com/u/pawan_018/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-
-<br clear="right" />
+</div>
 
 ---
 
