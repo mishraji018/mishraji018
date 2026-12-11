@@ -1,12 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=header" width="100%" alt="" />
-
-<h1 align="center"><a href="https://github.com/mishraji018"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=44&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=760&height=80&lines=Pawan+Kumar+Mishra" alt="Pawan Kumar Mishra" /></a></h1>
+<h1 align="center">
+  <img src="assets/banner.svg" width="100%" alt="Pawan Kumar Mishra - Software Developer" />
+</h1>
 
 <div align="center">
 
-<kbd>&nbsp;<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mishraji018.github.io/resume_mine/" title="Open my resume"><b>📄&nbsp;&nbsp;RESUME&nbsp;&nbsp;➜</b></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br />&nbsp;</kbd>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8B949E&center=true&vCenter=true&width=700&height=36&lines=Software+Developer;Building+AI-powered+desktop+tools;Full-stack+web+apps+%26+automation;Turning+ideas+into+working+products" alt="Software Developer" />
+<a href="https://mishraji018.github.io/resume_mine/" title="Open my resume"><img src="assets/resume-glow.svg" width="220" alt="Open my resume" title="Open my resume" /></a>
 
 I turn ideas into working products: voice assistants, business intelligence dashboards, and real-time apps.
 
