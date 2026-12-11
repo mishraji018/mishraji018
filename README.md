@@ -20,7 +20,7 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 ---
 
-## About Me
+<h2 align="center"><img src="assets/sec-about.svg" width="720" alt="About Me" /></h2>
 
 - Building full-stack and AI-powered projects, from desktop assistants to SaaS dashboards
 - Strengthening system design and ML fundamentals
@@ -29,7 +29,7 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 ---
 
-## Featured Projects
+<h2 align="center"><img src="assets/sec-projects.svg" width="720" alt="Featured Projects" /></h2>
 
 <table>
   <tr>
@@ -147,7 +147,7 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 ---
 
-## Tech Stack
+<h2 align="center"><img src="assets/sec-tech.svg" width="720" alt="Tech Stack" /></h2>
 
 <div align="center">
 
@@ -157,7 +157,7 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 ---
 
-## GitHub Stats
+<h2 align="center"><img src="assets/sec-stats.svg" width="720" alt="GitHub Stats" /></h2>
 
 <div align="center">
 
@@ -173,7 +173,7 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 ---
 
-## Let's Connect
+<h2 align="center"><img src="assets/sec-connect.svg" width="720" alt="Let's Connect" /></h2>
 
 I'm open to internships, collaborations, and open-source contributions. The best way to reach me is by WhatsApp, email or LinkedIn.
 
