@@ -89,7 +89,6 @@
       </a>
       <br />
       <a href="https://task-caretaker.vercel.app">
-        <img src="https://img.shields.io/badge/Live%20Demo-2ea043?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
       </a>
     </td>
     <td width="50%" align="center" valign="top">
