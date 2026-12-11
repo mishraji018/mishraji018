@@ -75,8 +75,13 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mishraji018&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mishraji018&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+![Followers](https://img.shields.io/github/followers/mishraji018?style=for-the-badge&logo=github&color=0A66C2)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mishraji018&query=$.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=0A66C2)
+![Profile Views](https://komarev.com/ghpvc/?username=mishraji018&style=for-the-badge&color=0A66C2&label=Profile%20Views)
+
+<br /><br />
+
+<img src="https://ghchart.rshah.org/0A66C2/mishraji018" alt="Contribution graph" width="90%" />
 
 </div>
 
