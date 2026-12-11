@@ -87,9 +87,6 @@
       <a href="https://github.com/mishraji018/task_caretaker">
         <img src="assets/card-task.svg" width="100%" alt="Task Caretaker - Plan the day. Get things done." />
       </a>
-      <br />
-      <a href="https://task-caretaker.vercel.app">
-      </a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/mishraji018/notice-saathi">
@@ -105,7 +102,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,py,java,mongodb,git,github&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=py,ts,js,react,tailwind,django,postgres,firebase,mongodb,git,github&theme=dark" alt="Tech stack" />
 
 </div>
 
@@ -121,7 +118,7 @@
 
 <br /><br />
 
-<img src="https://ghchart.rshah.org/0A66C2/mishraji018" alt="Contribution graph" width="90%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mishraji018&bg_color=0D1117&color=22D3EE&line=22D3EE&point=A78BFA&area=true&hide_border=true" alt="Contribution graph" width="95%" />
 
 </div>
 
@@ -129,7 +126,9 @@
 
 <h2 align="center"><img src="assets/sec-connect.svg" width="720" alt="Let's Connect" /></h2>
 
-I'm open to internships, collaborations, and open-source contributions. The best way to reach me is by WhatsApp, email or LinkedIn.
+<p align="center">
+  I'm open to internships, collaborations, and open-source contributions. The best way to reach me is by WhatsApp, email or LinkedIn.
+</p>
 
 <div align="center">
 
