@@ -1,14 +1,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=header" width="100%" alt="" />
 
+<h1 align="center">Pawan Kumar Mishra</h1>
+
 <div align="center">
 
-<img width="170" src="https://images.weserv.nl/?url=github.com/mishraji018.png&w=400&h=400&fit=cover&mask=circle" alt="Pawan Kumar Mishra" />
-
-<br />
-
-<a href="https://mishraji018.github.io/resume_mine/"><img src="https://img.shields.io/badge/%F0%9F%93%84%20VIEW%20MY%20RESUME-E11D48?style=for-the-badge" alt="View my resume" /></a>
-
-<a href="https://github.com/mishraji018"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=36&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Pawan+Kumar+Mishra" alt="Pawan Kumar Mishra" /></a>
+<a href="https://mishraji018.github.io/resume_mine/" title="Open my resume"><img src="assets/resume-glow.svg" width="220" alt="Open my resume" title="Open my resume" /></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8B949E&center=true&vCenter=true&width=700&height=36&lines=Software+Developer;Building+AI-powered+desktop+tools;Full-stack+web+apps+%26+automation;Turning+ideas+into+working+products" alt="Software Developer" />
 
@@ -196,6 +192,7 @@ I'm open to internships, collaborations, and open-source contributions. The best
 <a href="https://leetcode.com/u/pawan_018/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="52" height="52" alt="LeetCode" /></a>
 
 <br /><br />
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
 
