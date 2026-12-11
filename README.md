@@ -30,33 +30,75 @@ I turn ideas into working products: voice assistants, business intelligence dash
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>JARVIS</h3>
-      <p>Voice-controlled Windows desktop AI assistant. Speech-to-text and text-to-speech, LLM-based intent routing, and OS-level task execution with a security-hardened confirmation flow.</p>
-      <p><b>Stack:</b> Python · LLM · Speech-to-Text · TTS</p>
-      <p><a href="https://github.com/mishraji018/JARVIS">Repository</a> · <a href="#">Demo</a></p>
+      <h3>🎙️ JARVIS</h3>
+      <p><b><i>Talk to your PC. It listens, thinks and acts.</i></b></p>
+      <ul>
+        <li>Voice in, voice out: speech-to-text and text-to-speech loop</li>
+        <li>LLM-based intent routing to OS-level actions</li>
+        <li>Security-hardened confirmation flow for task execution</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/LLM-8B5CF6?style=flat-square" alt="LLM" />
+        <img src="https://img.shields.io/badge/Speech--to--Text-0A66C2?style=flat-square" alt="Speech-to-Text" />
+        <img src="https://img.shields.io/badge/TTS-0A66C2?style=flat-square" alt="TTS" />
+      </p>
+      <p><a href="https://github.com/mishraji018/JARVIS"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Insight Hub</h3>
-      <p>Full-stack AI-powered business intelligence SaaS with interactive dashboards and AI-generated insights, deployed on Vercel and Render.</p>
-      <p><b>Stack:</b> React · Vite · Django · PostgreSQL</p>
-      <p><a href="https://github.com/mishraji018/Insight-Hub">Repository</a> · <a href="#">Live demo</a></p>
+      <h3>📊 Insight Hub</h3>
+      <p><b><i>Turn raw business data into decisions.</i></b></p>
+      <ul>
+        <li>Interactive dashboards for business intelligence</li>
+        <li>AI-generated insights on top of your data</li>
+        <li>Full-stack SaaS, deployed on Vercel and Render</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      </p>
+      <p><a href="https://github.com/mishraji018/Insight-Hub"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>ChitChat-web</h3>
-      <p>Real-time chat application with an offline-first architecture, so messages queue and sync when the connection returns.</p>
-      <p><b>Stack:</b> React · Vite · TypeScript · Tailwind</p>
-      <p><a href="https://github.com/mishraji018/ChitChat-web">Repository</a> · <a href="#">Live demo</a></p>
+      <h3>💬 ChitChat-web</h3>
+      <p><b><i>Chat that keeps working without internet.</i></b></p>
+      <ul>
+        <li>Offline-first: messages queue while you're disconnected</li>
+        <li>Automatic sync when the connection returns</li>
+        <li>Real-time messaging for live conversations</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+      </p>
+      <p><a href="https://github.com/mishraji018/ChitChat-web"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>DevCanvas</h3>
-      <p>Developer visual tool that generates code and terminal screenshots and shareable social-ready cards.</p>
-      <p><b>Stack:</b> JavaScript · Tailwind · Framer Motion</p>
-      <p><a href="https://github.com/mishraji018/DevCanvas">Repository</a> · <a href="#">Live demo</a></p>
+      <h3>🎨 DevCanvas</h3>
+      <p><b><i>Make your code look good enough to share.</i></b></p>
+      <ul>
+        <li>Generates code and terminal screenshots</li>
+        <li>Shareable, social-ready cards in one click</li>
+        <li>Smooth, animated interface with Framer Motion</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
+        <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+      </p>
+      <p><a href="https://github.com/mishraji018/DevCanvas"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a></p>
     </td>
   </tr>
 </table>
+
+<!-- To add a live demo, put a button like this next to a project's repository button:
+<a href="YOUR_DEMO_URL"><img src="https://img.shields.io/badge/Live%20Demo-2ea043?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a> -->
 
 ---
 
