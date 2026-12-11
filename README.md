@@ -102,8 +102,6 @@ I'm open to internships, collaborations, and open-source contributions. The best
 
 <br /><br />
 
-WhatsApp: <a href="https://wa.me/918400018527">+91 84000 18527</a>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
 
 </div>
