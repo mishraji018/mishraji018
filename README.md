@@ -8,9 +8,13 @@
 
 I turn ideas into working products: voice assistants, business intelligence dashboards, and real-time apps.
 
+📍 Ghaziabad, Uttar Pradesh, India
+
 ![Open to](https://img.shields.io/badge/Open%20to-Internships%20%26%20Collabs-2ea043?style=for-the-badge)
 ![AI/ML](https://img.shields.io/badge/AI%20%2F%20ML-0A66C2?style=for-the-badge)
 ![Full Stack](https://img.shields.io/badge/Full%20Stack-0A66C2?style=for-the-badge)
+
+<a href="https://mishraji018.github.io/resume_mine/"><img src="https://img.shields.io/badge/View%20Resume-E11D48?style=for-the-badge&logo=readme&logoColor=white" alt="View Resume" /></a>
 
 <br clear="right" />
 
@@ -33,8 +37,8 @@ I turn ideas into working products: voice assistants, business intelligence dash
       <h3>🎙️ JARVIS</h3>
       <p><b><i>Talk to your PC. It listens, thinks and acts.</i></b></p>
       <ul>
-        <li>Voice in, voice out: speech-to-text and text-to-speech loop</li>
-        <li>LLM-based intent routing to OS-level actions</li>
+        <li>Voice in, voice out, with LLM-based intent routing to OS actions</li>
+        <li>Modular agents with a memory system and a HUD interface</li>
         <li>Security-hardened confirmation flow for task execution</li>
       </ul>
       <p>
@@ -43,7 +47,9 @@ I turn ideas into working products: voice assistants, business intelligence dash
         <img src="https://img.shields.io/badge/Speech--to--Text-0A66C2?style=flat-square" alt="Speech-to-Text" />
         <img src="https://img.shields.io/badge/TTS-0A66C2?style=flat-square" alt="TTS" />
       </p>
-      <p><a href="https://github.com/mishraji018/JARVIS"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a></p>
+      <p>
+        <a href="https://github.com/mishraji018/Voice_assistant_anti"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>📊 Insight Hub</h3>
@@ -59,7 +65,9 @@ I turn ideas into working products: voice assistants, business intelligence dash
         <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       </p>
-      <p><a href="https://github.com/mishraji018/Insight-Hub"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a></p>
+      <p>
+        <a href="https://github.com/mishraji018/insight-hub"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
+      </p>
     </td>
   </tr>
   <tr>
@@ -77,14 +85,16 @@ I turn ideas into working products: voice assistants, business intelligence dash
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
       </p>
-      <p><a href="https://github.com/mishraji018/ChitChat-web"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a></p>
+      <p>
+        <a href="https://github.com/mishraji018/ChitChat-web"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>🎨 DevCanvas</h3>
       <p><b><i>Make your code look good enough to share.</i></b></p>
       <ul>
         <li>Generates code and terminal screenshots</li>
-        <li>Shareable, social-ready cards in one click</li>
+        <li>Shareable, social-ready cards</li>
         <li>Smooth, animated interface with Framer Motion</li>
       </ul>
       <p>
@@ -92,13 +102,48 @@ I turn ideas into working products: voice assistants, business intelligence dash
         <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
         <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
       </p>
-      <p><a href="https://github.com/mishraji018/DevCanvas"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a></p>
+      <p>
+        <a href="https://github.com/mishraji018/Devcanvas"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✅ Task Caretaker</h3>
+      <p><b><i>Plan the day. Get things done.</i></b></p>
+      <ul>
+        <li>Productivity and task management web app</li>
+        <li>Built with React and Firebase</li>
+        <li>Live and deployed on Vercel</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
+      <p>
+        <a href="https://github.com/mishraji018/task_caretaker"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
+        <a href="https://task-caretaker.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-2ea043?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📄 Notice Saathi</h3>
+      <p><b><i>Confusing official notice? Get it in plain language.</i></b></p>
+      <ul>
+        <li>Explains official notices in simple, easy language</li>
+        <li>English-first, powered by generative AI</li>
+        <li>Hackathon project in Agentic AI &amp; Generative AI</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Generative%20AI-8B5CF6?style=flat-square" alt="Generative AI" />
+      </p>
+      <p>
+        <a href="https://github.com/mishraji018/notice-saathi"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
+      </p>
     </td>
   </tr>
 </table>
-
-<!-- To add a live demo, put a button like this next to a project's repository button:
-<a href="YOUR_DEMO_URL"><img src="https://img.shields.io/badge/Live%20Demo-2ea043?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a> -->
 
 ---
 
@@ -134,15 +179,19 @@ I'm open to internships, collaborations, and open-source contributions. The best
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Email" /></a>
+<a href="mailto:pmishra2084@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Email" /></a>
 &nbsp;
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/pawan-kr-mishra"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" /></a>
 &nbsp;
 <a href="https://wa.me/918400018527"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="52" height="52" alt="WhatsApp" /></a>
 &nbsp;
-<a href="https://YOUR_PORTFOLIO_URL"><img src="https://skillicons.dev/icons?i=chrome" width="52" alt="Portfolio" /></a>
+<a href="https://instagram.com/_mishra.ji_18"><img src="https://skillicons.dev/icons?i=instagram" width="52" alt="Instagram" /></a>
+&nbsp;
+<a href="https://leetcode.com/u/pawan_018/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="52" height="52" alt="LeetCode" /></a>
 
 <br /><br />
+
+<a href="mailto:pmishra2084@gmail.com">pmishra2084@gmail.com</a> · WhatsApp <a href="https://wa.me/918400018527">+91 84000 18527</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
 
