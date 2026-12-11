@@ -112,9 +112,9 @@
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/mishraji018?style=for-the-badge&logo=github&color=0A66C2)
-![Public Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mishraji018&query=$.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=0A66C2)
-![Profile Views](https://komarev.com/ghpvc/?username=mishraji018&style=for-the-badge&color=0A66C2&label=Profile%20Views)
+![Followers](https://img.shields.io/github/followers/mishraji018?style=for-the-badge&logo=github&logoColor=FBBF24&labelColor=0D1117&color=F59E0B)
+![Public Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/mishraji018&query=$.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=FBBF24&labelColor=0D1117&color=F59E0B)
+![Profile Views](https://komarev.com/ghpvc/?username=mishraji018&style=for-the-badge&labelColor=0D1117&color=F59E0B&label=Profile%20Views)
 
 <br /><br />
 
