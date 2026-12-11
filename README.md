@@ -8,13 +8,17 @@
 
 I turn ideas into working products: voice assistants, business intelligence dashboards, and real-time apps.
 
-📍 Ghaziabad, Uttar Pradesh, India
+<img src="https://img.shields.io/badge/%F0%9F%93%8D%20Location-Ghaziabad%2C%20India-1F2937?style=flat-square" alt="Location: Ghaziabad, India" />
+<img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Status-Open%20to%20work-2ea043?style=flat-square" alt="Status: Open to work" />
+<img src="https://img.shields.io/badge/%F0%9F%8E%AF%20Focus-AI%20%26%20Automation-8B5CF6?style=flat-square" alt="Focus: AI and Automation" />
 
-![Open to](https://img.shields.io/badge/Open%20to-Internships%20%26%20Collabs-2ea043?style=for-the-badge)
-![AI/ML](https://img.shields.io/badge/AI%20%2F%20ML-0A66C2?style=for-the-badge)
-![Full Stack](https://img.shields.io/badge/Full%20Stack-0A66C2?style=for-the-badge)
+<img src="https://img.shields.io/badge/Internships%20%26%20Collabs-2ea043?style=for-the-badge&logo=handshake&logoColor=white&label=OPEN%20TO&labelColor=374151" alt="Open to internships and collabs" />
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-8B5CF6?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI / ML" />
+<img src="https://img.shields.io/badge/Full%20Stack-0A66C2?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack" />
 
 <a href="https://mishraji018.github.io/resume_mine/"><img src="https://img.shields.io/badge/View%20Resume-E11D48?style=for-the-badge&logo=readme&logoColor=white" alt="View Resume" /></a>
+<a href="#lets-connect"><img src="https://img.shields.io/badge/Contact%20Me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me" /></a>
+<a href="https://leetcode.com/u/pawan_018/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 
 <br clear="right" />
 
