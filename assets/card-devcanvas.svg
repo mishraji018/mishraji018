@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="286" viewBox="0 0 460 286" fill="none">
+  <defs>
+    <linearGradient id="bg-card-devcanvas" x1="0" y1="0" x2="460" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131923"/>
+    </linearGradient>
+    <linearGradient id="stroke-card-devcanvas" x1="8" y1="8" x2="452" y2="278" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <filter id="glow-card-devcanvas" x="-8%" y="-8%" width="116%" height="116%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid-card-devcanvas" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip-card-devcanvas">
+      <rect x="8" y="8" width="444" height="270" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <rect x="8" y="8" width="444" height="270" rx="20" fill="url(#bg-card-devcanvas)"/>
+  <g clip-path="url(#clip-card-devcanvas)">
+    <rect x="8" y="8" width="444" height="270" fill="url(#grid-card-devcanvas)"/>
+    <ellipse cx="70" cy="40" rx="120" ry="55" fill="#FB923C" fill-opacity="0.06"/>
+  </g>
+  <rect x="8" y="8" width="444" height="270" rx="20"
+        stroke="url(#stroke-card-devcanvas)" stroke-width="1.6" filter="url(#glow-card-devcanvas)"/>
+
+  <circle cx="408" cy="36" r="2.5" fill="#FB923C" fill-opacity="0.9"/>
+  <circle cx="419" cy="36" r="2.5" fill="#FBBF24" fill-opacity="0.6"/>
+  <circle cx="430" cy="36" r="2.5" fill="#8B949E" fill-opacity="0.35"/>
+
+  <circle cx="46" cy="48" r="20" fill="#FB923C" fill-opacity="0.10" stroke="url(#stroke-card-devcanvas)" stroke-width="1.5"/>
+  <g transform="translate(34, 36)" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 13l3 2-3 2"/><path d="M13 17h4"/>
+  </g>
+
+  <text x="78" y="45" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="0.4" fill="#F0F6FC">DevCanvas</text>
+  <text x="78" y="65" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" font-style="italic" fill="#9CA3AF">Make your code look good enough to share.</text>
+
+  <line x1="26" y1="84" x2="434" y2="84" stroke="#30363D" stroke-width="1"/>
+
+  <circle cx="32" cy="108" r="3" fill="#FB923C"/>
+  <text x="45" y="112" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">Generates code and terminal screenshots</text>
+  <circle cx="32" cy="136" r="3" fill="#FB923C"/>
+  <text x="45" y="140" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">Shareable, social-ready cards</text>
+  <circle cx="32" cy="164" r="3" fill="#FB923C"/>
+  <text x="45" y="168" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">Smooth, animated UI with Framer Motion</text>
+
+  <rect x="26" y="198" width="93" height="24" rx="7" fill="#161B22" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="72.5" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">JavaScript</text>
+  <rect x="127" y="198" width="78" height="24" rx="7" fill="#161B22" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="166.0" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">Tailwind</text>
+  <rect x="213" y="198" width="114" height="24" rx="7" fill="#161B22" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="270.0" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">Framer Motion</text>
+
+  <line x1="26" y1="238" x2="434" y2="238" stroke="#21262D" stroke-width="1"/>
+  <circle cx="31" cy="256" r="3" fill="#FBBF24"/>
+  <text x="41" y="259.5" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.2" letter-spacing="0.8" fill="#8B949E">DEVELOPER TOOL</text>
+  <text x="434" y="259.5" text-anchor="end" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#FB923C">VIEW REPO &#x2197;</text>
+</svg>
