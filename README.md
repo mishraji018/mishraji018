@@ -6,15 +6,23 @@
 
 <a href="https://mishraji018.github.io/resume_mine/" title="Open my resume"><img src="assets/resume-glow.svg" width="220" alt="Open my resume" title="Open my resume" /></a>
 
-I turn ideas into working products: voice assistants, business intelligence dashboards, and real-time apps.
+<br />
 
-<kbd>&nbsp;📍 Ghaziabad, India&nbsp;</kbd>&nbsp;
-<kbd>&nbsp;🟢 Open to work&nbsp;</kbd>&nbsp;
-<kbd>&nbsp;🎯 AI &amp; Automation&nbsp;</kbd>
+<h3 align="center">I turn ideas into <code>working products</code></h3>
 
-<kbd>&nbsp;🤝 Internships &amp; Collabs&nbsp;</kbd>&nbsp;
-<kbd>&nbsp;🧠 AI / ML&nbsp;</kbd>&nbsp;
-<kbd>&nbsp;🌐 Full Stack&nbsp;</kbd>
+<b>🎙️ Voice assistants</b> &nbsp;·&nbsp; <b>📊 Business intelligence dashboards</b> &nbsp;·&nbsp; <b>💬 Real-time apps</b>
+
+<br />
+
+<kbd>&nbsp;&nbsp;📍 Ghaziabad, India&nbsp;&nbsp;</kbd>&nbsp;&nbsp;
+<kbd>&nbsp;&nbsp;🟢 Open to work&nbsp;&nbsp;</kbd>&nbsp;&nbsp;
+<kbd>&nbsp;&nbsp;🎯 AI &amp; Automation&nbsp;&nbsp;</kbd>
+
+<br />
+
+<kbd>&nbsp;&nbsp;🤝 Internships &amp; Collabs&nbsp;&nbsp;</kbd>&nbsp;&nbsp;
+<kbd>&nbsp;&nbsp;🧠 AI / ML&nbsp;&nbsp;</kbd>&nbsp;&nbsp;
+<kbd>&nbsp;&nbsp;🌐 Full Stack&nbsp;&nbsp;</kbd>
 
 </div>
 
@@ -22,10 +30,28 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 <h2 align="center"><img src="assets/sec-about.svg" width="720" alt="About Me" /></h2>
 
-- Building full-stack and AI-powered projects, from desktop assistants to SaaS dashboards
-- Strengthening system design and ML fundamentals
-- Open to collaborating on AI/ML and open-source projects
-- Currently exploring: LLM tool-use, model deployment, and offline-first architectures
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💻 What I build</h3>
+      <p>Full-stack and AI-powered projects, from <b>desktop assistants</b> to <b>SaaS dashboards</b>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 Sharpening</h3>
+      <p><b>System design</b> and <b>ML fundamentals</b>, one project at a time.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔭 Exploring</h3>
+      <p><b>LLM tool-use</b>, <b>model deployment</b> and <b>offline-first</b> architectures.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 Open to</h3>
+      <p>Collaborating on <b>AI/ML</b> and <b>open-source</b> projects, plus internships.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
