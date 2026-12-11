@@ -95,7 +95,4 @@ I'm open to internships, collaborations, and open-source contributions. The best
 <a href="https://YOUR_PORTFOLIO_URL"><img src="https://skillicons.dev/icons?i=chrome" width="52" alt="Portfolio" /></a>
 
 <br /><br />
-
-WhatsApp: <a href="https://wa.me/918400018527">+91 84000 18527</a>
-
 </div>
