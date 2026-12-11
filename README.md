@@ -59,114 +59,43 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🎙️ JARVIS</h3>
-      <p><b><i>Talk to your PC. It listens, thinks and acts.</i></b></p>
-      <ul>
-        <li>Voice in, voice out, with LLM-based intent routing to OS actions</li>
-        <li>Modular agents with a memory system and a HUD interface</li>
-        <li>Security-hardened confirmation flow for task execution</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/LLM-8B5CF6?style=flat-square" alt="LLM" />
-        <img src="https://img.shields.io/badge/Speech--to--Text-0A66C2?style=flat-square" alt="Speech-to-Text" />
-        <img src="https://img.shields.io/badge/TTS-0A66C2?style=flat-square" alt="TTS" />
-      </p>
-      <p>
-        <a href="https://github.com/mishraji018/Voice_assistant_anti"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mishraji018/Voice_assistant_anti">
+        <img src="assets/card-jarvis.svg" width="100%" alt="JARVIS - Talk to your PC. It listens, thinks and acts." />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>📊 Insight Hub</h3>
-      <p><b><i>Turn raw business data into decisions.</i></b></p>
-      <ul>
-        <li>Interactive dashboards for business intelligence</li>
-        <li>AI-generated insights on top of your data</li>
-        <li>Full-stack SaaS, deployed on Vercel and Render</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      </p>
-      <p>
-        <a href="https://github.com/mishraji018/insight-hub"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mishraji018/insight-hub">
+        <img src="assets/card-insight.svg" width="100%" alt="Insight Hub - Turn raw business data into decisions." />
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>💬 ChitChat-web</h3>
-      <p><b><i>Chat that keeps working without internet.</i></b></p>
-      <ul>
-        <li>Offline-first: messages queue while you're disconnected</li>
-        <li>Automatic sync when the connection returns</li>
-        <li>Real-time messaging for live conversations</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-      </p>
-      <p>
-        <a href="https://github.com/mishraji018/ChitChat-web"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mishraji018/ChitChat-web">
+        <img src="assets/card-chitchat.svg" width="100%" alt="ChitChat-web - Chat that keeps working without internet." />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>🎨 DevCanvas</h3>
-      <p><b><i>Make your code look good enough to share.</i></b></p>
-      <ul>
-        <li>Generates code and terminal screenshots</li>
-        <li>Shareable, social-ready cards</li>
-        <li>Smooth, animated interface with Framer Motion</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-        <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
-      </p>
-      <p>
-        <a href="https://github.com/mishraji018/Devcanvas"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mishraji018/Devcanvas">
+        <img src="assets/card-devcanvas.svg" width="100%" alt="DevCanvas - Make your code look good enough to share." />
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>✅ Task Caretaker</h3>
-      <p><b><i>Plan the day. Get things done.</i></b></p>
-      <ul>
-        <li>Productivity and task management web app</li>
-        <li>Built with React and Firebase</li>
-        <li>Live and deployed on Vercel</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      </p>
-      <p>
-        <a href="https://github.com/mishraji018/task_caretaker"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
-        <a href="https://task-caretaker.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-2ea043?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mishraji018/task_caretaker">
+        <img src="assets/card-task.svg" width="100%" alt="Task Caretaker - Plan the day. Get things done." />
+      </a>
+      <br />
+      <a href="https://task-caretaker.vercel.app">
+        <img src="https://img.shields.io/badge/Live%20Demo-2ea043?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>📄 Notice Saathi</h3>
-      <p><b><i>Confusing official notice? Get it in plain language.</i></b></p>
-      <ul>
-        <li>Explains official notices in simple, easy language</li>
-        <li>English-first, powered by generative AI</li>
-        <li>Hackathon project in Agentic AI &amp; Generative AI</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Generative%20AI-8B5CF6?style=flat-square" alt="Generative AI" />
-      </p>
-      <p>
-        <a href="https://github.com/mishraji018/notice-saathi"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mishraji018/notice-saathi">
+        <img src="assets/card-notice.svg" width="100%" alt="Notice Saathi - Confusing official notice? Get it in plain language." />
+      </a>
     </td>
   </tr>
 </table>
@@ -217,7 +146,6 @@ I'm open to internships, collaborations, and open-source contributions. The best
 
 <br /><br />
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
+<img src="assets/footer-thanks.svg" width="720" alt="Thanks for visiting" />
 
 </div>
