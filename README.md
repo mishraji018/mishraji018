@@ -31,13 +31,13 @@ I turn ideas into working products: voice assistants, business intelligence dash
       <h3>JARVIS</h3>
       <p>Voice-controlled Windows desktop AI assistant. Speech-to-text and text-to-speech, LLM-based intent routing, and OS-level task execution with a security-hardened confirmation flow.</p>
       <p><b>Stack:</b> Python · LLM · Speech-to-Text · TTS</p>
-      <p><a href="https://github.com/YOUR_USERNAME/JARVIS">Repository</a> · <a href="#">Demo</a></p>
+      <p><a href="https://github.com/mishraji018/JARVIS">Repository</a> · <a href="#">Demo</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>Insight Hub</h3>
       <p>Full-stack AI-powered business intelligence SaaS with interactive dashboards and AI-generated insights, deployed on Vercel and Render.</p>
       <p><b>Stack:</b> React · Vite · Django · PostgreSQL</p>
-      <p><a href="https://github.com/YOUR_USERNAME/Insight-Hub">Repository</a> · <a href="#">Live demo</a></p>
+      <p><a href="https://github.com/mishraji018/Insight-Hub">Repository</a> · <a href="#">Live demo</a></p>
     </td>
   </tr>
   <tr>
@@ -45,18 +45,16 @@ I turn ideas into working products: voice assistants, business intelligence dash
       <h3>ChitChat-web</h3>
       <p>Real-time chat application with an offline-first architecture, so messages queue and sync when the connection returns.</p>
       <p><b>Stack:</b> React · Vite · TypeScript · Tailwind</p>
-      <p><a href="https://github.com/YOUR_USERNAME/ChitChat-web">Repository</a> · <a href="#">Live demo</a></p>
+      <p><a href="https://github.com/mishraji018/ChitChat-web">Repository</a> · <a href="#">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>DevCanvas</h3>
       <p>Developer visual tool that generates code and terminal screenshots and shareable social-ready cards.</p>
       <p><b>Stack:</b> JavaScript · Tailwind · Framer Motion</p>
-      <p><a href="https://github.com/YOUR_USERNAME/DevCanvas">Repository</a> · <a href="#">Live demo</a></p>
+      <p><a href="https://github.com/mishraji018/DevCanvas">Repository</a> · <a href="#">Live demo</a></p>
     </td>
   </tr>
 </table>
-
-> Tip: add a 10-second GIF or screenshot of each project above its description. It's the biggest single upgrade you can make.
 
 ---
 
@@ -77,8 +75,8 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mishraji018&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mishraji018&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
