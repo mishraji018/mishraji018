@@ -1,16 +1,10 @@
 <div align="center">
 
-# Pawan Kumar Mishra
+<a href="https://github.com/mishraji018"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=60&lines=Pawan+Kumar+Mishra" alt="Pawan Kumar Mishra" /></a>
 
 **Software Developer · Building AI-powered desktop and web tools**
 
 I turn ideas into working products: voice assistants, business intelligence dashboards, and real-time apps.
-
-<a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Email" /></a>
-&nbsp;
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" /></a>
-&nbsp;
-<a href="https://YOUR_PORTFOLIO_URL"><img src="https://skillicons.dev/icons?i=chrome" width="52" alt="Portfolio" /></a>
 
 </div>
 
@@ -88,7 +82,7 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 ## Let's Connect
 
-I'm open to internships, collaborations, and open-source contributions. The best way to reach me is by email or LinkedIn.
+I'm open to internships, collaborations, and open-source contributions. The best way to reach me is by WhatsApp, email or LinkedIn.
 
 <div align="center">
 
@@ -96,6 +90,12 @@ I'm open to internships, collaborations, and open-source contributions. The best
 &nbsp;
 <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" /></a>
 &nbsp;
+<a href="https://wa.me/918400018527"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="52" height="52" alt="WhatsApp" /></a>
+&nbsp;
 <a href="https://YOUR_PORTFOLIO_URL"><img src="https://skillicons.dev/icons?i=chrome" width="52" alt="Portfolio" /></a>
+
+<br /><br />
+
+WhatsApp: <a href="https://wa.me/918400018527">+91 84000 18527</a>
 
 </div>
