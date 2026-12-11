@@ -6,9 +6,11 @@
 
 I turn ideas into working products: voice assistants, business intelligence dashboards, and real-time apps.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+<a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Email" /></a>
+&nbsp;
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://YOUR_PORTFOLIO_URL"><img src="https://skillicons.dev/icons?i=chrome" width="52" alt="Portfolio" /></a>
 
 </div>
 
@@ -62,10 +64,7 @@ I turn ideas into working products: voice assistants, business intelligence dash
 
 <div align="center">
 
-![Python](https://skillicons.dev/icons?i=py,js,ts,c,cpp&theme=dark)
-![Frontend](https://skillicons.dev/icons?i=react,html,css,tailwind,vite&theme=dark)
-![Backend](https://skillicons.dev/icons?i=django,nodejs,express,postgres,mongodb&theme=dark)
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,vercel,postman&theme=dark)
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,py,java,mongodb,git,github&theme=dark" alt="Tech stack" />
 
 </div>
 
@@ -93,8 +92,10 @@ I'm open to internships, collaborations, and open-source contributions. The best
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+<a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Email" /></a>
+&nbsp;
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://YOUR_PORTFOLIO_URL"><img src="https://skillicons.dev/icons?i=chrome" width="52" alt="Portfolio" /></a>
 
 </div>
