@@ -1,66 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="286" viewBox="0 0 460 286" fill="none">
-  <defs>
-    <linearGradient id="bg-card-devcanvas" x1="0" y1="0" x2="460" y2="286" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131923"/>
-    </linearGradient>
-    <linearGradient id="stroke-card-devcanvas" x1="8" y1="8" x2="452" y2="278" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FB923C"/>
-      <stop offset="100%" stop-color="#FBBF24"/>
-    </linearGradient>
-    <filter id="glow-card-devcanvas" x="-8%" y="-8%" width="116%" height="116%">
-      <feGaussianBlur stdDeviation="4.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <pattern id="grid-card-devcanvas" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
-    </pattern>
-    <clipPath id="clip-card-devcanvas">
-      <rect x="8" y="8" width="444" height="270" rx="20"/>
-    </clipPath>
-  </defs>
-
-  <rect x="8" y="8" width="444" height="270" rx="20" fill="url(#bg-card-devcanvas)"/>
-  <g clip-path="url(#clip-card-devcanvas)">
-    <rect x="8" y="8" width="444" height="270" fill="url(#grid-card-devcanvas)"/>
-    <ellipse cx="70" cy="40" rx="120" ry="55" fill="#FB923C" fill-opacity="0.06"/>
-  </g>
-  <rect x="8" y="8" width="444" height="270" rx="20"
-        stroke="url(#stroke-card-devcanvas)" stroke-width="1.6" filter="url(#glow-card-devcanvas)"/>
-
-  <circle cx="408" cy="36" r="2.5" fill="#FB923C" fill-opacity="0.9"/>
-  <circle cx="419" cy="36" r="2.5" fill="#FBBF24" fill-opacity="0.6"/>
-  <circle cx="430" cy="36" r="2.5" fill="#8B949E" fill-opacity="0.35"/>
-
-  <circle cx="46" cy="48" r="20" fill="#FB923C" fill-opacity="0.10" stroke="url(#stroke-card-devcanvas)" stroke-width="1.5"/>
-  <g transform="translate(34, 36)" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 13l3 2-3 2"/><path d="M13 17h4"/>
-  </g>
-
-  <text x="78" y="45" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="0.4" fill="#F0F6FC">DevCanvas</text>
-  <text x="78" y="65" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" font-style="italic" fill="#9CA3AF">Make your code look good enough to share.</text>
-
-  <line x1="26" y1="84" x2="434" y2="84" stroke="#30363D" stroke-width="1"/>
-
-  <circle cx="32" cy="108" r="3" fill="#FB923C"/>
-  <text x="45" y="112" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">Generates code and terminal screenshots</text>
-  <circle cx="32" cy="136" r="3" fill="#FB923C"/>
-  <text x="45" y="140" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">Shareable, social-ready cards</text>
-  <circle cx="32" cy="164" r="3" fill="#FB923C"/>
-  <text x="45" y="168" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">Smooth, animated UI with Framer Motion</text>
-
-  <rect x="26" y="198" width="93" height="24" rx="7" fill="#161B22" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="72.5" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">JavaScript</text>
-  <rect x="127" y="198" width="78" height="24" rx="7" fill="#161B22" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="166.0" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">Tailwind</text>
-  <rect x="213" y="198" width="114" height="24" rx="7" fill="#161B22" stroke="#FB923C" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="270.0" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">Framer Motion</text>
-
-  <line x1="26" y1="238" x2="434" y2="238" stroke="#21262D" stroke-width="1"/>
-  <circle cx="31" cy="256" r="3" fill="#FBBF24"/>
-  <text x="41" y="259.5" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.2" letter-spacing="0.8" fill="#8B949E">DEVELOPER TOOL</text>
-  <text x="434" y="259.5" text-anchor="end" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#FB923C">VIEW REPO &#x2197;</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" role="img" aria-label="DevCanvas" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FB923C"/><stop offset="1" stop-color="#FBBF24"/></linearGradient>
+<linearGradient id="fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+<filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="11"/></filter>
+<clipPath id="card"><rect x="16" y="16" width="488" height="288" rx="24"/></clipPath>
+</defs>
+<rect x="16" y="16" width="488" height="288" rx="24" fill="url(#g)" filter="url(#blur)" opacity="0.3"><animate attributeName="opacity" values="0.16;0.5;0.16" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="16" y="16" width="488" height="288" rx="24" fill="url(#fill)"/>
+<g clip-path="url(#card)"><rect x="16" y="16" width="488" height="288" fill="url(#grid)"/></g>
+<rect x="16" y="16" width="488" height="288" rx="24" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+<rect x="16" y="16" width="488" height="288" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.5" stroke-linecap="round" pathLength="1000" stroke-dasharray="45 955"><animate attributeName="stroke-dashoffset" values="1000;0" dur="6s" repeatCount="indefinite"/></rect>
+<circle cx="64" cy="64" r="27" fill="#0D1117" stroke="url(#g)" stroke-width="2"/>
+<g transform="translate(49.6 49.6) scale(1.2)" fill="none" stroke="#FB923C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v16H3z"/><path d="M3 9h18"/><path d="M7 13l3 2-3 2"/><path d="M13 17h4"/></g>
+<text x="106" y="73" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="25" font-weight="700" fill="#E6EDF3">DevCanvas</text>
+<rect x="388" y="50" width="96" height="28" rx="14" fill="none" stroke="url(#g)" stroke-width="1.6"/>
+<text x="436" y="68.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#FB923C">VIEW REPO ↗</text>
+<text x="40" y="116" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="16" font-style="italic" font-weight="600" fill="#FB923C">Make your code look good enough to share.</text>
+<line x1="40" y1="130" x2="480" y2="130" stroke="url(#g)" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="48" cy="155" r="3.5" fill="#FB923C"/><text x="62" y="160" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9D1D9">Generates code and terminal screenshots</text>
+<circle cx="48" cy="183" r="3.5" fill="#FB923C"/><text x="62" y="188" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9D1D9">Shareable, social-ready cards</text>
+<circle cx="48" cy="211" r="3.5" fill="#FB923C"/><text x="62" y="216" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9D1D9">Smooth, animated UI with Framer Motion</text>
+<rect x="40" y="246" width="106" height="28" rx="14" fill="#FB923C" fill-opacity="0.12" stroke="#FB923C" stroke-opacity="0.55"/><text x="93.0" y="264.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">JavaScript</text>
+<rect x="156" y="246" width="89" height="28" rx="14" fill="#FB923C" fill-opacity="0.12" stroke="#FB923C" stroke-opacity="0.55"/><text x="200.5" y="264.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Tailwind</text>
+<rect x="255" y="246" width="130" height="28" rx="14" fill="#FB923C" fill-opacity="0.12" stroke="#FB923C" stroke-opacity="0.55"/><text x="320.0" y="264.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Framer Motion</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1NmE2NGE4Yi0zOGZkLTRkOGMtODgxNS1kNGE5ZjQ4NDUyMjAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOqPmXYqKQQaQwEGz9oA00YAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNDg3NjlmNS01MmEyLTRkNmEtYWNmZC03YTBiOTM1Zjk1NjdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoWfOc82Z2X2n7EU5+koKaywAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8nXH3FoxDRrnZ+VpFDqM3uw0hrfCdhUhJunAGQ4d03+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPlgTDTBi2XRh0Dol1c+sBcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYID3o8Dzz2bR6DYN6joxVHz6gCJHDFKMVHJIb3vF0GzTGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRCgZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU2YTY0YThiLTM4ZmQtNGQ4Yy04ODE1LWQ0YTlmNDg0NTIyMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU4YmYwMjA5LTA2M2ItNDhjMC1hMzNkLWU0OTlmZGUyZDViM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDydcfcWjENGudn5WkUOoze7DSGt8J2FSEm6cAZDh3Tf6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg4KVAZ4q6NZp9peI0ebIA59enrI7qGyTqbt5S2+DLIZSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggPDKrkCUO7YVUDFiCDE8HNFLYQz9GX+5UgD+imJoR2Hp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMUZAUtiKoRwHhW8GoElMEKJ37YDcpNQdHC+VwelnAZiQLZD0f22hIMmfWGE4lSEfTfHFc2pjmIX0c1GiG0ekeU=</c2pa:manifest></metadata></svg>

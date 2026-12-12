@@ -1,68 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="286" viewBox="0 0 460 286" fill="none">
-  <defs>
-    <linearGradient id="bg-card-insight" x1="0" y1="0" x2="460" y2="286" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#131923"/>
-    </linearGradient>
-    <linearGradient id="stroke-card-insight" x1="8" y1="8" x2="452" y2="278" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A78BFA"/>
-      <stop offset="100%" stop-color="#F472B6"/>
-    </linearGradient>
-    <filter id="glow-card-insight" x="-8%" y="-8%" width="116%" height="116%">
-      <feGaussianBlur stdDeviation="4.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <pattern id="grid-card-insight" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
-    </pattern>
-    <clipPath id="clip-card-insight">
-      <rect x="8" y="8" width="444" height="270" rx="20"/>
-    </clipPath>
-  </defs>
-
-  <rect x="8" y="8" width="444" height="270" rx="20" fill="url(#bg-card-insight)"/>
-  <g clip-path="url(#clip-card-insight)">
-    <rect x="8" y="8" width="444" height="270" fill="url(#grid-card-insight)"/>
-    <ellipse cx="70" cy="40" rx="120" ry="55" fill="#A78BFA" fill-opacity="0.06"/>
-  </g>
-  <rect x="8" y="8" width="444" height="270" rx="20"
-        stroke="url(#stroke-card-insight)" stroke-width="1.6" filter="url(#glow-card-insight)"/>
-
-  <circle cx="408" cy="36" r="2.5" fill="#A78BFA" fill-opacity="0.9"/>
-  <circle cx="419" cy="36" r="2.5" fill="#F472B6" fill-opacity="0.6"/>
-  <circle cx="430" cy="36" r="2.5" fill="#8B949E" fill-opacity="0.35"/>
-
-  <circle cx="46" cy="48" r="20" fill="#A78BFA" fill-opacity="0.10" stroke="url(#stroke-card-insight)" stroke-width="1.5"/>
-  <g transform="translate(34, 36)" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>
-  </g>
-
-  <text x="78" y="45" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="0.4" fill="#F0F6FC">Insight Hub</text>
-  <text x="78" y="65" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" font-style="italic" fill="#9CA3AF">Turn raw business data into decisions.</text>
-
-  <line x1="26" y1="84" x2="434" y2="84" stroke="#30363D" stroke-width="1"/>
-
-  <circle cx="32" cy="108" r="3" fill="#A78BFA"/>
-  <text x="45" y="112" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">Interactive business intelligence dashboards</text>
-  <circle cx="32" cy="136" r="3" fill="#A78BFA"/>
-  <text x="45" y="140" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">AI-generated insights on top of your data</text>
-  <circle cx="32" cy="164" r="3" fill="#A78BFA"/>
-  <text x="45" y="168" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#C9D1D9">Full-stack SaaS on Vercel and Render</text>
-
-  <rect x="26" y="198" width="57" height="24" rx="7" fill="#161B22" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="54.5" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">React</text>
-  <rect x="91" y="198" width="50" height="24" rx="7" fill="#161B22" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="116.0" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">Vite</text>
-  <rect x="149" y="198" width="64" height="24" rx="7" fill="#161B22" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="181.0" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">Django</text>
-  <rect x="221" y="198" width="93" height="24" rx="7" fill="#161B22" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="267.5" y="213.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.8" fill="#E6EDF3">PostgreSQL</text>
-
-  <line x1="26" y1="238" x2="434" y2="238" stroke="#21262D" stroke-width="1"/>
-  <circle cx="31" cy="256" r="3" fill="#F472B6"/>
-  <text x="41" y="259.5" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.2" letter-spacing="0.8" fill="#8B949E">FULL-STACK SAAS</text>
-  <text x="434" y="259.5" text-anchor="end" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#A78BFA">VIEW REPO &#x2197;</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" role="img" aria-label="Insight Hub" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+<linearGradient id="fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+<filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="11"/></filter>
+<clipPath id="card"><rect x="16" y="16" width="488" height="288" rx="24"/></clipPath>
+</defs>
+<rect x="16" y="16" width="488" height="288" rx="24" fill="url(#g)" filter="url(#blur)" opacity="0.3"><animate attributeName="opacity" values="0.16;0.5;0.16" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="16" y="16" width="488" height="288" rx="24" fill="url(#fill)"/>
+<g clip-path="url(#card)"><rect x="16" y="16" width="488" height="288" fill="url(#grid)"/></g>
+<rect x="16" y="16" width="488" height="288" rx="24" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+<rect x="16" y="16" width="488" height="288" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.5" stroke-linecap="round" pathLength="1000" stroke-dasharray="45 955"><animate attributeName="stroke-dashoffset" values="1000;0" dur="6s" repeatCount="indefinite"/></rect>
+<circle cx="64" cy="64" r="27" fill="#0D1117" stroke="url(#g)" stroke-width="2"/>
+<g transform="translate(49.6 49.6) scale(1.2)" fill="none" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></g>
+<text x="106" y="73" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="25" font-weight="700" fill="#E6EDF3">Insight Hub</text>
+<rect x="388" y="50" width="96" height="28" rx="14" fill="none" stroke="url(#g)" stroke-width="1.6"/>
+<text x="436" y="68.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#A78BFA">VIEW REPO ↗</text>
+<text x="40" y="116" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="16" font-style="italic" font-weight="600" fill="#A78BFA">Turn raw business data into decisions.</text>
+<line x1="40" y1="130" x2="480" y2="130" stroke="url(#g)" stroke-opacity="0.35" stroke-width="1"/>
+<circle cx="48" cy="155" r="3.5" fill="#A78BFA"/><text x="62" y="160" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9D1D9">Interactive business intelligence dashboards</text>
+<circle cx="48" cy="183" r="3.5" fill="#A78BFA"/><text x="62" y="188" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9D1D9">AI-generated insights on top of your data</text>
+<circle cx="48" cy="211" r="3.5" fill="#A78BFA"/><text x="62" y="216" font-family="'Segoe UI',Roboto,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C9D1D9">Full-stack SaaS on Vercel and Render</text>
+<rect x="40" y="246" width="65" height="28" rx="14" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.55"/><text x="72.5" y="264.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">React</text>
+<rect x="115" y="246" width="56" height="28" rx="14" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.55"/><text x="143.0" y="264.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Vite</text>
+<rect x="181" y="246" width="73" height="28" rx="14" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.55"/><text x="217.5" y="264.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">Django</text>
+<rect x="264" y="246" width="106" height="28" rx="14" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.55"/><text x="317.0" y="264.5" text-anchor="middle" font-family="'Fira Code','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#E6EDF3">PostgreSQL</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiYWUyZGIxOS1lY2VkLTQ0YmUtOTVmMC1mNDhiZTI3ZjU3ZGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH91CDXyF2zL88nFIA9/2kcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMmExZTM5Yi0yNWYxLTQ1YjItODQyZC00ZDQ4NWZjMmZmNmJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNosP3FehyHNKoqx+GpN7F6mwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggh6ZOp5dqR7wO1nzAg3cL8mvxwrIbwmZPgLtbWTSdzMekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHnADZjP7UxOmB4ucYD+so0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIC4wOaRvfRmAAHbhria6AVlsEEfrQ0F7sP4NgDfwXK+SZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRGlZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJhZTJkYjE5LWVjZWQtNDRiZS05NWYwLWY0OGJlMjdmNTdkZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjliOTJkNWIwLWIzMTMtNDg2MC04OWQyLTE5NDAyZmE1NDk4OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCHpk6nl2pHvA7WfMCDdwvya/HCshvCZk+Au1tZNJ3Mx6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggt+m1uUhfi+ekb6gaybM/9nCR3YqadT+lSwqhghh/igGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggTe+oncML9yc3aWIa0tBYAySmYnWYzljkXHRsCZ4b5790Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHCoxPY6p7rVGdWcUlaheXiNgNZrJvppMRZ8X+waIOP5nt+LZSRNLh1pB5FD8C5hyYWH1I5kNs5LdscR7rtUIow=</c2pa:manifest></metadata></svg>
