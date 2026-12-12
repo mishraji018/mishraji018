@@ -68,7 +68,6 @@
 <a href="https://github.com/mishraji018/task_caretaker"><img src="assets/card-task.svg" width="48%" alt="Task Caretaker" /></a>
 <a href="https://github.com/mishraji018/notice-saathi"><img src="assets/card-notice.svg" width="48%" alt="Notice Saathi" /></a>
 
-<sub>🔗 <a href="https://task-caretaker.vercel.app">Task Caretaker live demo</a> &nbsp;·&nbsp; 📂 <a href="https://github.com/mishraji018?tab=repositories">All repositories</a></sub>
 
 </div>
 
@@ -94,7 +93,7 @@
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mishraji018&bg_color=0d1117&color=58a6ff&line=a78bfa&point=ffffff&area=true&area_color=58a6ff&hide_border=true&radius=10" alt="Contribution activity graph" width="95%" />
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="95%" />
 
 </div>
 
@@ -117,6 +116,7 @@ I'm open to internships, collaborations, and open-source contributions. The best
 <a href="https://leetcode.com/u/pawan_018/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="52" height="52" alt="LeetCode" /></a>
 
 <br /><br />
+
 <img src="assets/footer-thanks.svg" width="720" alt="Thanks for visiting" />
 
 </div>
